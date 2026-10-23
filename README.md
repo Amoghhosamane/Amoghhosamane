@@ -40,7 +40,7 @@ CS student and AI researcher building intelligent, production-grade software. Re
 
 `React` `Next.js` `TypeScript` `Node.js` `AI`
 
-**[→ Live Demo](https://case-base-saas.vercel.app/)**
+**[→ Live Demo](https://breakthrough-med.com/)**
 
 </div>
 
