@@ -29,22 +29,6 @@ CS student and AI researcher building intelligent, production-grade software. Re
 
 </div>
 
----
-
-## Featured Product
-
-<div align="center">
-
-### 🩺 CaseBase — Healthcare SaaS
-**Clinical reasoning & medical education platform, built for real users.**
-
-`React` `Next.js` `TypeScript` `Node.js` `AI`
-
-**[→ Live Demo](https://breakthrough-med.com/)**
-
-</div>
-
----
 
 ## Focus Areas
 
